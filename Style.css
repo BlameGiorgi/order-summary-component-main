@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family:Red Hat Display,sans-serif;
+}
+
+.container {
+    width: 1440px;
+    background-color: hsl(225, 100%, 94%);
+    background-image: url("images/pattern-background-desktop.svg");
+    background-repeat: no-repeat;
+}
+
+.card {
+    border-radius: 15px;
+    width: 450px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    height: 570px;
+
+}
+
+.card-content {
+    margin-top: 10px
+
+}
+
+.title {
+    color: black;
+}
+
+.p {
+    margin-top: 10px;
+    width: 310px;
+    margin-left: 70px;
+    color: hsl(224, 23%, 55%);
+}
+
+.plan {
+    background-color: #eae8e8;
+    width: 350px;
+    margin-left: 50px;
+    border-radius: 10px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+    height: 80px;
+    margin-top: 20px;
+}
+
+.card-change {
+}
+
+.idk {
+    flex-direction: column
+}
+
+.card-image {
+    border-radius: 15px;
+
+}
+
+.card-change a {
+    margin-left: 100px
+}
+
+.card-btn {
+    display: flex;
+    flex-direction: column;
+    width: 350px;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+
+.btn {
+    background-color: hsl(245, 75%, 52%);
+    color: white;
+    border-radius: 10px;
+    height: 40px;
+}
+
+.cancel {
+    border: none;
+    height: 40px;
+    background-color: white;
+;
+}
+.music-note {
+    margin-left: 20px;
+}
